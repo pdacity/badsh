@@ -419,3 +419,16 @@ for (let i = 0; i < 4; i++) {
 PS: можно шелом и rbash (это алиас от bash -r) но так быстрее найдет.
 
 PPS: Команда ```chattr +i /etc/passwd``` немного усложнит задачу и продлит веселье.
+
+
+---
+## Star History
+
+<a href="https://www.star-history.com/?repos=pdacity%2Fbadsh&type=date&legend=bottom-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=pdacity/badsh&type=date&theme=dark&legend=bottom-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=pdacity/badsh&type=date&legend=bottom-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=pdacity/badsh&type=date&legend=bottom-right" />
+ </picture>
+</a>
+
