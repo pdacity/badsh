@@ -439,3 +439,7 @@ PPS: Команда ```chattr +i /etc/passwd``` немного усложнит 
  </picture>
 </a>
 
+## Contributors
+
+<!-- readme: contributors -start -->
+<!-- readme: contributors -end -->
