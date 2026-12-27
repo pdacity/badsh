@@ -442,4 +442,17 @@ PPS: Команда ```chattr +i /etc/passwd``` немного усложнит 
 ## Contributors
 
 <!-- readme: contributors -start -->
+<table>
+	<tbody>
+		<tr>
+            <td align="center">
+                <a href="https://github.com/pdacity">
+                    <img src="https://avatars.githubusercontent.com/u/30793797?v=4" width="100;" alt="pdacity"/>
+                    <br />
+                    <sub><b>Dmitry Malinin</b></sub>
+                </a>
+            </td>
+		</tr>
+	<tbody>
+</table>
 <!-- readme: contributors -end -->
