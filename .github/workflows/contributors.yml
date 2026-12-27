@@ -15,6 +15,6 @@ jobs:
     name: Update contributors in README
     steps:
       - name: Contribute List
-        uses: akhilmhdh/contributors-readme-action@v2.3.11
+        uses: guibranco/github-contributors-readme-action@v2.3.12
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
