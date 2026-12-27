@@ -441,7 +441,7 @@ PPS: Команда ```chattr +i /etc/passwd``` немного усложнит 
 
 ## Contributors
 
-<!-- readme: contributors -start -->
+<!-- readme: VenskijNick,contributors -start -->
 <table>
 	<tbody>
 		<tr>
@@ -455,4 +455,4 @@ PPS: Команда ```chattr +i /etc/passwd``` немного усложнит 
 		</tr>
 	</tbody>
 </table>
-<!-- readme: contributors -end -->
+<!-- readme: VenskijNick,contributors -end -->
