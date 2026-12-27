@@ -453,6 +453,6 @@ PPS: Команда ```chattr +i /etc/passwd``` немного усложнит 
                 </a>
             </td>
 		</tr>
-	<tbody>
+	</tbody>
 </table>
 <!-- readme: contributors -end -->
