@@ -446,6 +446,13 @@ PPS: Команда ```chattr +i /etc/passwd``` немного усложнит 
 	<tbody>
 		<tr>
             <td align="center">
+                <a href="https://github.com/venskijnick">
+                    <img src="https://avatars.githubusercontent.com/u/136001688?v=4" width="100;" alt="venskijnick"/>
+                    <br />
+                    <sub><b>venskijnick</b></sub>
+                </a>
+            </td>
+            <td align="center">
                 <a href="https://github.com/pdacity">
                     <img src="https://avatars.githubusercontent.com/u/30793797?v=4" width="100;" alt="pdacity"/>
                     <br />
